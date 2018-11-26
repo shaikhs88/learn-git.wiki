@@ -76,4 +76,19 @@ https://unix.stackexchange.com/questions/82944/how-to-grep-for-text-in-a-file-an
 
 https://bash.cyberciti.biz/guide/File_attributes_comparisons
 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+http://www.grymoire.com/Unix/Sed.html
+
+https://bash.cyberciti.biz/guide/While_loop
+
+https://www.thegeekstuff.com/2010/01/8-powerful-awk-built-in-variables-fs-ofs-rs-ors-nr-nf-filename-fnr/?ref=binfind.com/web
+
+https://bash.cyberciti.biz/guide/Setting_shell_options
+
+https://bash.cyberciti.biz/guide/The_case_statement
+
+https://linuxaria.com/howto/understanding-the-top-command-on-linux
+
+
 
