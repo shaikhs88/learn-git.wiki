@@ -82,3 +82,25 @@ debug1: SSH2_MSG_NEWKEYS received
 debug1: SSH2_MSG_SERVICE_REQUEST sent
 Write failed: Broken pipe
 
+
+==============================================================================
+
+**xmanager**
+
+install packages and reboot
+
+
+rpm -qa | grep -i libgcc
+rpm -qa | grep -i libXext
+rpm -qa | grep -i llibXext
+rpm -qa | grep -i libXrender
+rpm -qa | grep -i libXtst
+
+/etc/init.d/network restart
+
+
+yum install libgcc* libXext* libXext* libXrender* libXtst* -y
+ 
+
+
+
